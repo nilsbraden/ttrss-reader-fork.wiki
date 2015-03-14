@@ -1,6 +1,3 @@
-#summary Contains information about every work of other people this app is built upon.
-#labels Featured
-
 = Licenses =
 
 == HtmlCleaner == 
