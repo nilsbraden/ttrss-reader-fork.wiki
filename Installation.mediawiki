@@ -1,0 +1,8 @@
+= Setup =
+
+The Tiny Tiny RSS installation on your server needs to be set up to use its API. Please follow those few steps for EVERY user for which you want the API to be enabled (this is a per-user-preference!):
+
+  # Login to your Tiny Tiny RSS instance
+  # Go to Preferences
+  # In the Advanced section, set "Enable external API" to yes
+  # Save the changes
