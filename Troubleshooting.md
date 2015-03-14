@@ -1,0 +1,4 @@
+# Troubleshooting
+
+ * To get more specific error-messages and additional information about what happens "behind the scenes" when the reader is active you should install the app [**CatLog**](https://play.google.com/store/apps/details?id=com.nolanlawson.logcat) or [http://code.google.com/p/alogcat/ from the project-page]. It allows the read the device-logs in a handy GUI and you can press Menu->Filter to filter for messages from specific programs. For TTRSS-Reader you can simply filter for all output by adding "ttrss" as a filter
+ * If you cannot figure out what the problem is or you have found a bug in the software please feel free to a) contact me (see [Contact](https://github.com/nilsbraden/ttrss-reader-fork/wiki/Changelog)) or b) open a new issue [**here**](https://github.com/nilsbraden/ttrss-reader-fork/issues).
