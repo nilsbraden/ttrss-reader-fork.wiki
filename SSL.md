@@ -9,26 +9,22 @@ If you want to use the reader with an encrypted connection and a self-signed cer
 # Steps to create your own keystore
 
 1. Fetch the public key certificate from your server
-    echo | openssl s_client -connect <yourserver>:443 2>&1 |  sed -ne '/-BEGIN CERTIFICATE-/,/-END CERTIFICATE-/p' > cert.pem
+
+`echo | openssl s_client -connect <yourserver>:443 2>&1 |  sed -ne '/-BEGIN CERTIFICATE-/,/-END CERTIFICATE-/p' > cert.pem`
+
 (change "yourserver" to the location of you ttrss-server)
 
 2. Create a keystore in the **Bouncy Castle keystore format**
-    export CLASSPATH=bcprov-jdk16-145.jar
-    keytool \
-        -import \
-        -v \
-        -trustcacerts \
-        -alias 0 \
-        -file cert.pem \
-        -keystore store.bks \
-        -storetype BKS \
-        -provider org.bouncycastle.jce.provider.BouncyCastleProvider \
-        -providerpath /usr/share/java/bcprov.jar \
-        -storepass <yourpassword>
+
+`export CLASSPATH=bcprov-jdk16-145.jar`
+
+`keytool -import -v -trustcacerts -alias 0 -file cert.pem -keystore store.bks -storetype BKS -provider org.bouncycastle.jce.provider.BouncyCastleProvider -providerpath /usr/share/java/bcprov.jar -storepass <yourpassword>`
+
 (change "yourpassword" to the password you want to set for your keystore)
 
 3. Put the file to the following location
-    /sdcard/Android/data/org.ttrssreader/files/store.bks
+
+`/sdcard/Android/data/org.ttrssreader/files/store.bks`
 
 4. Start ttrss-reader and change the SSL-Preferences to suit your needs
 
