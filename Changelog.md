@@ -1,4 +1,22 @@
 # Changes
+
+## Version 1.82
+  * Read ALT-Text from tags of type IMAGE_ANCHOR too (Read TITLE-Tag first, if empty read ALT-Tag)
+  * Slight layout changes, buttons now appear a bit more Lollipop-Styled
+  * Fixed synchronisation issues with virtual categories when rotating device
+  * Slightly changed the visible items in the actionbar
+  * Fixed internal problem with imageCache leading to FCs
+  * Fixed Issue #268: disable media loading
+  * Fixed issue #269: Server-local cached images cannot be downloaded when HTTP Authentication is in use
+  * Ask for confirmation before marking virtual categories and feed-collections as read.
+  * Fixed Issue #270: Option to disable "All Read", "Feed Read", "Feeds Read" buttons
+  * Added YesNoDialog to marking a feed as read if the current feed is a union of all feeds of a category.
+  * Fixed Issue #272: ttrss-reader calls home without asking for permission. If the user disables chrasreports, the minSupportedVersion.txt is not updated anymore. I also included a hint in the preference regarding this issue.
+  * Fixes Issue #248: Copy feed text. Added copy content method by long press within an article.
+  * Tweaked swiping mechanism: Only accept movement as a swipe if the horizontal distance was greater then the vertical distance
+  * Added animations for slide left/right
+  * Reduced database operations while beeing offline
+
 ## Version 1.81 (1)
   * Attempt to build with PRNGFixes again (fixes Issue #264)
   * Fixed Issue #253: "Adding a new feed will put it in a random category"
