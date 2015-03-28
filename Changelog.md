@@ -1,6 +1,6 @@
 # Changes
 
-## Version 1.82
+## Version 1.82 (2)
   * Read ALT-Text from tags of type IMAGE_ANCHOR too (Read TITLE-Tag first, if empty read ALT-Tag)
   * Slight layout changes, buttons now appear a bit more Lollipop-Styled
   * Fixed synchronisation issues with virtual categories when rotating device
@@ -16,6 +16,7 @@
   * Tweaked swiping mechanism: Only accept movement as a swipe if the horizontal distance was greater then the vertical distance
   * Added animations for slide left/right
   * Reduced database operations while beeing offline
+  * Fixed issue #274: "Mark all read" suddenly marks everything read and not only the shown category
 
 ## Version 1.81 (1)
   * Attempt to build with PRNGFixes again (fixes Issue #264)
