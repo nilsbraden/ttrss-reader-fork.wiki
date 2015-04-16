@@ -1,5 +1,13 @@
 # Changes
 
+## Version 1.83
+  * Modified theme, reduced complexity, introduced first Material theme stuff (slightly changed the layout and the spacing of items, changed some colors and so on)
+  * Allow resetting the ImageCache from the preferences menu
+  * Reduce impact on the UI when running the ImageCache, fixed bugs interfering with the ImageCache
+  * Fix HTML entities appearing in image captions
+  * Implemented new Toolbar as replacement for ActionBar which was removed with Lollipop for some reason
+  * Added content filtering for API levels below 17 to avoid vulnerability for scripting attacks
+
 ## Version 1.82 (2)
   * Read ALT-Text from tags of type IMAGE_ANCHOR too (Read TITLE-Tag first, if empty read ALT-Tag)
   * Slight layout changes, buttons now appear a bit more Lollipop-Styled
