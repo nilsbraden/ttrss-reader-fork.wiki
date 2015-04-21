@@ -1,5 +1,9 @@
 # Changes
 
+## Version 1.83.1
+  * Fixed problem with Samsung devices running Android 4.2.2
+  * Fixed FCs
+
 ## Version 1.83
   * Modified theme, reduced complexity, introduced first Material theme stuff (slightly changed the layout and the spacing of items, changed some colors and so on)
   * Allow resetting the ImageCache from the preferences menu
