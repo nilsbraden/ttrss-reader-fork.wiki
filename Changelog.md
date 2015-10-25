@@ -1,5 +1,24 @@
 # Changes
 
+## Version 1.86.1
+* Fixed FC
+
+## Version 1.86.0
+* Display server-side-cached-images behind http auth
+* Slightly adjusted order of menu items
+* Fixed Issue #293: blank screen when trying to publish articles in firefox
+* Make the initial webview transparent to show theme colour
+* Handle exceptions from invalid preference values
+* Avoid sending duplicate error reports
+* Removed deprecated connector based on old apache libraries
+* Moved reset-operations (Preferences->Menu) into background threads)
+
+## Version 1.85.2
+ * Fixed several FCs
+
+## Version 1.85
+ * Fixed Issue #287: SSL broken with self-signed certificates, added SSL-Preference to disable update of security provide via Google Play services.
+
 ## Version 1.85
   * Fix FC when asynchronously adding remote files
   * Fixed FC when articleFragment was not attached to Activity anymore
