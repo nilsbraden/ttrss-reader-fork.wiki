@@ -1,6 +1,6 @@
 # Changes
 
-Version 1.88
+## Version 1.88
  * Update french translation
  * Notes: Show notes within articles
  * Notes: Added notes are also internally set on the article, not just on the server
