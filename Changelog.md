@@ -1,5 +1,18 @@
 # Changes
 
+Version 1.88
+ * Update french translation
+ * Notes: Show notes within articles
+ * Notes: Added notes are also internally set on the article, not just on the server
+ * Notes: Disconnected notes and publishing since the two are not connected
+ * Notes: Re-modeled temporary storage of notes and marked articles for later synchronization
+ * Reset font when marked as read
+ * Fixed problem with text-align mode
+ * Fixed DB-reset method
+ * Properly handle metered networks (eg. wifi with traffic restriction)
+ * Stop ImageCache when connectivity changes (wifi to mobile)
+ * Allow cancel of ImageCache via menu
+
 ## Version 1.87
  * Fixed NPE when subscribing to a new feed and selecting a category
  * Removed remaining references to the preference "Use old connector"
