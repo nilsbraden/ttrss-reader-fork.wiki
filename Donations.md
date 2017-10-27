@@ -13,13 +13,6 @@ A PayPal Link with USD as currency is here:
 
 The page still shows up in german though, I have no idea how to change this.
 
-## Flattr
-If you wish to use flattr you can use the following Button or the Link below to flattr this project.
-
-<wiki:gadget border="0" url="http://nilsbraden.de/android/tt-rss/google-project-hosting.xml" width="110" height="20" up_url="https://ttrss-reader-fork.googlecode.com/" />
-
-[Direct Link to the flattr-Thing](https://flattr.com/thing/382465/TTRSS-Reader)
-
 I am grateful for every donation and they motivate me to do more work on the project. :)
 
 Thank you very much!
