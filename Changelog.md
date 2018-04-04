@@ -1,5 +1,51 @@
 # Changes
 
+## Version 1.93.3
+ * Note for users on Android Oreo (8.x): I reverted some changes (new library versions mainly) and forcibly disabled the animations preference to make sure moving between articles works again. This currently is the only solution I have for #374.
+ * Fix issue #371: feedname not shown and empty in overview
+ * Fix issue #376: Trust anchor for certification path not found
+ * Fix issue #372: Add option for disable feed icons downloading
+ * Fixed some preferences not saved
+
+## Version 1.93.2
+ * Debug-build to test client-certificates
+
+## Version 1.93.1
+ * Fixed missing feed when going back
+
+## Version 1.93.0
+ * Add support for User-added-CAs from Android 7 (thx to maikbrueggemann)
+ * Add SOCKS5 proxy support (thx to Jon Rosenberger)
+ * Add support for ssl client certificates (thx to Jon Rosenberger)
+ * Support GZip for response compression (thx to Jon Rosenberger)
+ * Download feed icons and display them in feed list (thx to MoriTanosuke)
+
+## Version 1.92.0
+ * Removed obsolete hardening code for SSL certificates
+ * Fixed implementation of Media Downloader
+ * Updated french translation (thanks to guillaume-uH57J9)
+ * Chinese translation (thanks to Kevin Mao)
+
+## Version 1.91.1
+ * Better display of unread count with badges
+ * Improvements to toolbar back arrow behavior and unread notes
+ * Dutch translation (and some changes to English strings)
+ * Hide uncategorized feeds if hiding read categories and no uncategorized feeds with unread articles
+ * Add support for single user tt-rss instances
+ * Bugifx: Fix invisible menu items and image caption dialog (Issue #324)
+ * Bugfix: Fixed crash described in issue #331
+ * Bugfix: Fixed NoClassDefFoundError because of old API
+
+## Version 1.90
+ * Bugifx-release: Fix FC while parsing new output from server api (added field for GUID)
+
+## Version 1.89
+ * Fixed errors when ImageCache couldn\'t be accessed
+ * Fixed some problems with external storage access
+ * Sort list of wifi networks by SSID in Preferences-per-Wifi dialog
+ * Fixed crash when accessing NetworkInfo
+ * Improved reuse of existing views
+
 ## Version 1.88
  * Update french translation
  * Notes: Show notes within articles
