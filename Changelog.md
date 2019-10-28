@@ -1,5 +1,22 @@
 # Changes
 
+##Version 1.94.6
+ * Fixed Issue #348: NullPointerException
+ * Fixed Issue #382: feed icons not working with HTTP basic auth
+ * Add option to disable loading/display of feed icons
+ * Fixed progressbar appearing when opening feeds
+ * Fixed Issue #387: Fix gradle wrapper
+ * Removed lots of unnecessary compatibility libraries and external resources
+ * Update internal stuff (use libraries for AndroidX, fix lots of lint warnings, remove deprecated API usage, fix minor security issues, removed unused parts)
+ * Completely re-wrote the preferences implementation, please expect this to still have issues
+ * Fixed reset of preferences, moved items to main preferences screen
+ * Fixed crash while parsing of ALT-Tags from HTML
+ * Fixed issues with dark theme (black and white currently don\'t work but should be replaced by Day\/Night mode anyway)
+ * Fixed more crashes from beta tests
+ * Keep R8/ProGuard from removing all the Fragments I added for the preferences
+ * Fixed Issue #394: Dark themes also work again
+ * Fixed: Now properly ignoring errors when updating Play Services and the user wants to ignore them
+
 ## Version 1.93.3
  * Note for users on Android Oreo (8.x): I reverted some changes (new library versions mainly) and forcibly disabled the animations preference to make sure moving between articles works again. This currently is the only solution I have for #374.
  * Fix issue #371: feedname not shown and empty in overview
