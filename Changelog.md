@@ -1,6 +1,6 @@
 # Changes
 
-##Version 1.94.6
+## Version 1.94.6
  * Fixed Issue #348: NullPointerException
  * Fixed Issue #382: feed icons not working with HTTP basic auth
  * Add option to disable loading/display of feed icons
