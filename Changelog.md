@@ -1,14 +1,23 @@
 # Changes
 
+## Version 1.94.9
+ * Support more devices without touchscreen (Android TV)
+ * Fix #406: Access to clipboard changed with Android 10
+ * Fixed some translation issues, unified strings accross translations
+ * Fixed #415: Caching and refresh of http-auth username/password works now
+ * Fixed masking of other password fields (HTTP-Auth, SSL keystore)
+
 ## Version 1.94.8
  * Fixed several potential error sources
  * Added better handling of unparseable JSON data in server replies
  * Fix username/password fields, no line breaks anymore and masked the password again
  * Fixed Locale/Tasker plugin
+
 ## Version 1.94.7
  * Fixed #411: "Tasker plugin not working when launched from Automate" (please re-configure plugin in your tasks to make it work!)
  * Fixed #403: "Font too small, article unreadable" by enforcing reasonable boundaries for textZoom values
  * Fixed several problems with old Android API
+
 ## Version 1.94.6
  * Fixed Issue #348: NullPointerException
  * Fixed Issue #382: feed icons not working with HTTP basic auth
@@ -119,7 +128,7 @@
 ## Version 1.85
   * Fix FC when asynchronously adding remote files
   * Fixed FC when articleFragment was not attached to Activity anymore
-  * Fixed FC "IllegalStateException: Content view not yet created" 
+  * Fixed FC "IllegalStateException: Content view not yet created"
   * Improved DB-Adapters to avoid FC when accessing closed cursors
   * Fixed FC when ImageCache runs extremely long
   * Fixed FC "IllegalStateException: Can not perform this action after onSaveInstanceState"
@@ -170,7 +179,7 @@
 
 ## Version 1.80
   * Revert to default implementation of SecureRandom because the suggested bugfix from Google (http://android-developers.blogspot.de/2013/08/some-securerandom-thoughts.html) seems to crash on some devices. Due to this the SSL implementation "may not receive cryptographically strong values". I'm investigating solutions for this. Thank you for your patience. :)
-  
+
 ## Version 1.79 (2)
   * Flash screen when notify is necessary and device has no vibrator
   * Store size of tablet view per feed
@@ -189,7 +198,7 @@
   * Fixed download of attached media files (Issue #256)
 
 ## Version 1.77 (2)
-  * Added support for TLS v1.3, dropped support for SSL v3 
+  * Added support for TLS v1.3, dropped support for SSL v3
   * Fixed problems with ImageCache not downloading images
   * Added menuitem to filter "articles with cached images"
   * Fixed some locking problems
@@ -215,7 +224,7 @@
   * Added preference for min and max size of cached files
   * Increased length of max size of ImageCache
   * Fixed some bugs regarding caching of files
-  * Fixed crashes after rotating while dialogs are visible 
+  * Fixed crashes after rotating while dialogs are visible
 
 ## Version 1.73 (4)
   * Fixed "Go back after mark all read"
@@ -241,7 +250,7 @@
   * Moved lots of stuff to the background so the UI should be more responsive
   * Fixed several bugs introduced with the christmas-update
   * Fixed a bug that slowed down article fetching quite much
-  
+
 ## Version 1.7
   * Completely rewrote DB-Adapters for lists, cursors are now managed by the system which should reduce the number of FCs
   * Added support for themes, initially there are two dark (dark and completely black) and two light (light and white) themes available
@@ -253,12 +262,12 @@
   * Fixed bug #143: New preference for "Online only when on WiFi"
   * Fixed bug #204: some preferences don't update immediately
   * Scroll headlines when using two-pane layout and opening next article
-  * Add warning dialog before marking several or all feeds as read 
+  * Add warning dialog before marking several or all feeds as read
   * Security-Bugfix for fragment vulnerability
 
 ## Version 1.63
   * Enabled zoom controls again. If they are enabled in preferences the gestures in article-view (swipe and scroll up/down to show/hide ActionBar) won't work anymore!
-  * Make frames of tablet-layout resizable 
+  * Make frames of tablet-layout resizable
 
 ## Version 1.62 (1)
   * Fixed some rotation related issues, app should not crash anymore but it might display wrong stuff sometimes
@@ -274,7 +283,7 @@
 
 ## Version 1.6
   * Added two-pane tablet-layout
-  * Added preference to set some preference based on which wifi-network is currently used 
+  * Added preference to set some preference based on which wifi-network is currently used
   * Many changes to ImageCache and DB-access
   * Updated german translation (thanks to Martin Mueller)
 
@@ -320,7 +329,7 @@
   * Added a preference to "Invert browsing articles"
   * Fixed problems with the new preference-dialog
   * Added confirmation dialog to unsubscribe from feed
-  
+
 ## Version 1.48 (1)
   * New Preference-Layout, new Icons, fixed compatibility with old devices
   * Fixed progressbar for ImageCache
@@ -361,10 +370,10 @@
 
 ## Version 1.43
   * Added ability to schedule updates with Tasker/Locale
-  
+
 ## Version 1.42
   * Switching to next or previous articles/feeds is much faster now
-  * Major refactoring to make use of fragments and someday be able to implement a two-pane-layout...  
+  * Major refactoring to make use of fragments and someday be able to implement a two-pane-layout...
   * Fixed several Bugs, closed forgotten cursors and layout-problems
   * Switched HTTP-Library (Apache -> HttpUrlConnection) for SSL-SNI Support
   * Minor bugfixes
@@ -386,12 +395,12 @@
 ## Version 1.38
   * Adapt to API-changes, number of articles to be fetched at once has been reduced to 60, got no idea why but am now dealing with it properly.
   * Fixed some bugs in the mechanism to fetch new articles.
-  
+
 ## Version 1.37
   * Changed events, refreshing of the UI should now be really fast
   * Changed update-mechanism
   * Fixed refresh-button
-  * Added separate Build for old devices (below Android 2.1) 
+  * Added separate Build for old devices (below Android 2.1)
   * Bugfixes
 
 ## Version 1.36
@@ -440,7 +449,7 @@
 ## Version 1.26 (1)
   * Fixed FC on startup. Sry about that. I made changes for Android 4.0 and didn't properly test with older versions.
   * Completed work on background tasks
-  * Minor changes 
+  * Minor changes
 
 ## Version 1.25
   * Reduced time to switch activities
@@ -456,7 +465,7 @@
 
 ## Version 1.23
   * Downloaded attachments are opened when tapping the notification now
-  * Player for downloaded files is chosen depending on file-extension (internal display of media-files hasn't changed)  
+  * Player for downloaded files is chosen depending on file-extension (internal display of media-files hasn't changed)
   * Minor Bugfixes
 
 ## Version 1.22
@@ -503,7 +512,7 @@
   * Removed ArticleCache. Same thing happens automatically when CategoryView is opened.
   * Fixed ImageCache for unreliable connections
   * Starred/Published articles are not purged anymore, article-limit in settings does not apply to these.
-  
+
 ## Version 1.08
   * Fixed connectivity-problems (no more endless waiting with spinning activity-wheel)
   * Added preference to disable swipe and instead use buttons for browsing articles. Still a bit buggy.
@@ -533,7 +542,7 @@
   * Refactored ImageCache, removed unused abstractions
   * Fixed some bugs
   * Fixed a problem with articles beeing marked as read only when opening the feed
-  * Will remove support for server-versions prior to 1.5.3 in next release 
+  * Will remove support for server-versions prior to 1.5.3 in next release
 
 ## Version 1.04
   * Do VACUUM only once a month or manually from preferences
@@ -635,7 +644,7 @@
   * New: Added long-press option to Category-View, showing list of all articles inside (Please note that updating all feeds in a category can take a while but it happens in background anyway)
   * Addressed connectivity problems (probably no more annoying "could not connect"-messages)
   * Small bugfixes
-  
+
 ## Version 0.8.8
   * Fixed Issue #49: ([ttrss-reader-fork closes on launch and with wrong password](https://code.google.com/p/ttrss-reader-fork/issues/detail?id=49))
   * Fixed Issue #50: ([New Article unread are shown](https://code.google.com/p/ttrss-reader-fork/issues/detail?id=50))
@@ -647,7 +656,7 @@
   * Performance improvements for ImageCache
   * Minor fixes for retrieving of articles
   * Fixed accidental jump to first feed while browsing
-  
+
 ## Version 0.8.6
   * ImageCache download now parallelized into 4 threads (ArticleCache: 8 threads)
   * Some performance tweaks
@@ -664,11 +673,11 @@
   * Caching now works independent from online/offline state
   * Added Offline-Synchronisation (article-state, star, published is synchronized later when browsing offline)
   * Navigate by keyboard: n for next, b for previous article/feed
-  
+
 ## Version 0.8.3
   * Fixed Articles not getting purged according to "Store articles limit"
   * Probably fixed OutOfMemory problem while fetching articles
-  
+
 ## Version 0.8.2
   * Added ArticleCache (load all new articles at once) for Donators
   * Refresh unread-state while browsing unread articles
@@ -693,7 +702,7 @@
   * Fixed Issue #36: ([functional - suggestion](https://code.google.com/p/ttrss-reader-fork/issues/detail?id=36)) (show read articles for Virtual Categories)
   * Fixed Issue #37: ([display source in view "All Articles"](https://code.google.com/p/ttrss-reader-fork/issues/detail?id=379)
   * Fixed Issue #38: ([mark all read in "All Articles"](https://code.google.com/p/ttrss-reader-fork/issues/detail?id=38))
-  * Fixed Issue #40: (Better error-handling for disabled API and Not logged in 
+  * Fixed Issue #40: (Better error-handling for disabled API and Not logged in
 
 ## Version 0.7.8
   * Added HTTP-Authentication. Resolves Issue #32 ([If an http 401 (denied) is received, try http authentication](https://code.google.com/p/ttrss-reader-fork/issues/detail?id=32))
@@ -705,7 +714,7 @@
   * Tried to add compatibility-mode for old (pre 1.5) servers
 
 ## Version 0.7.6
-  * New Application-Icon and Overlay-icons for star/publish 
+  * New Application-Icon and Overlay-icons for star/publish
   * Added support for the star- and publish-feature. Resolves Issue #23 ([Toggle star/unstar of an article](https://code.google.com/p/ttrss-reader-fork/issues/detail?id=10))
   * Fixed display of fresh/starred/published articles in the virtual feeds
   * Fixed handling of URLs in Article-View
@@ -722,7 +731,7 @@
   * Fixed Bug with unread-counts
   * Implemented new API-methods from tt-rss.org to avoid the manual hacking
   * Added german localisation
-  
+
 ## Version 0.7.3
   * Problems with API from 1.4.3.1 are (hopefully) resolved. Please mail me if i am wrong :)
 
@@ -825,7 +834,7 @@
 ## Version 0.5.6
   * Fixed isOnline always returning false on device (does work in emulator though)
   * Fixed crash on startup if no settings were specified yet
-  * Refactored Main-Activity and put StorageReceiver in seperate class 
+  * Refactored Main-Activity and put StorageReceiver in seperate class
 
 ## Version 0.5.5
   * Update unread-counts on startup
