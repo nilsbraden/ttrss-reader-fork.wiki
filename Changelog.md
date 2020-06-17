@@ -1,5 +1,13 @@
 # Changes
 
+## Version 1.95.0
+ * Completely rebuilt Wifibased-Preferences for Android 10
+ * Fixed a lot of missing translations
+ * Request Permsissions when they are needed (Storage, Location)
+ * Fixed compatibility with older Android versions
+ * Fixed FC when starting ImageCache after asking about mobile/metered network
+ * Use new API to get current network state
+
 ## Version 1.94.9
  * Support more devices without touchscreen (Android TV)
  * Fix #406: Access to clipboard changed with Android 10
