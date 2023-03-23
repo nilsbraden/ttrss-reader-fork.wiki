@@ -1,5 +1,46 @@
 # Changes
 
+## Version 1.97.1
+ * Just updated libraries and API levels to keep this app available through Google Play Store
+ * Bump version_code. I'm so tired of updating releases via Google…
+ 
+## Version 1.96.6
+ * Fix #452: Added column \"score\" to DB initialization
+ 
+## Version 1.96.5
+ * Fix #451: Crash because of changes in server, unexpected config object in login response
+ * Fix #450: Crash on initializing OkHttpClient, also removed async behavior on controller init
+ * Fix #448: Fix init of DB for new column \"score\"
+ 
+## Version 1.96.4
+ * Fixed: Display correct headline after going back from category to main
+ * Fixed: Properly configured SSL settings for OkHttp
+ * Make read articles more transparent so that unread ones stand out more
+ * Added a preference to show Mark Read/Unread button instead of Publish
+ 
+## Version 1.96.3
+ * Fix #437: White screen on app launch by adding a default background showing the app icon
+ * Fix #429: Hide articles with negative score in fresh feed
+ * Second attempt: Fix #445: Problem with \"Go back after mark all items as read\"
+ * Added more logging to check for problems with tablet ui
+ 
+## Version 1.96.2
+ * Fix #445: Close app with \"Go back after mark all read\" on main page
+ * Fix #439: Login issues due to removed base64 encoding of credentials
+ * Fix #441: Mark as read generates a warning on the server
+ 
+## Version 1.96.1
+ * Use OkHttp Library to reduce issues with SSL, optimize re-use of existing connection
+ * Attempt fix of issue #425: Crash upon backing out to top of folder structure
+ 
+## Version 1.95.8
+ * Implement dark mode following system-wide dark mode (or battery-saver on Android Pie or earlier)
+ * Enable automatic dark theme by default
+ * Use OkHttp library to allow using TLSv1.3 on Android Pie or earlier
+ 
+## Version 1.95.1
+ * Bugfixes (connectivity problems with new API, empty result lists, subscribing to new feed, FC on back pressed, …)
+
 ## Version 1.95.0
  * Completely rebuilt Wifibased-Preferences for Android 10
  * Fixed a lot of missing translations
