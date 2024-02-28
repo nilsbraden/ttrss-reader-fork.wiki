@@ -1,5 +1,11 @@
 # Changes
 
+## Version 1.97.4
+ * Implement Worker for Android 14 compatibility
+
+## Version 1.97.2
+ * Updated libraries and API levels
+
 ## Version 1.97.1
  * Just updated libraries and API levels to keep this app available through Google Play Store
  * Bump version_code. I'm so tired of updating releases via Google…
