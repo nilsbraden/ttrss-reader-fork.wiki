@@ -1,5 +1,23 @@
 # Changes
 
+## Version 1.97.99
+ * Due to the high amount of nonsense developers are forced to comply with I decided not to update the release for Play Store compatibility anymore. I'm doing this in my spare time and I'm NOT going to provide Google with a Video to show why this app needs permission to run foreground services… It's become such a nuisance that this will be the last release here. From now on you can find updates via https://github.com/nilsbraden/ttrss-reader-fork/ or a little later on F-Droid.
+
+## Version 1.97.9
+ * Bump new versions to stay in play store..
+ * Properly handle Edge-to-Edge mode of Android 15
+ 
+## Version 1.97.8
+ * Quick fix for #477 "Rendering under status bar in Android 15": disable edge-to-ege display for now
+ 
+## Version 1.97.6
+ * Fix swiping in article view #474 (thanks to c-ren for implementing a fix!)
+ * Updated libraries and API levels
+ 
+## Version 1.97.5
+ * Updated libraries and API levels
+ * Raised minApiLevel accordingly (to 21, Android 5)
+
 ## Version 1.97.4
  * Implement Worker for Android 14 compatibility
 
